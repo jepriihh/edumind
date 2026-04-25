@@ -122,7 +122,11 @@ export default function JurnalPage() {
                     {entry.emotion}
                   </p>
                 </div>
-                <SentimentBadge sentiment={entry.sentiment} />
+                <SentimentBadge
+                  sentiment={
+                    entry.sentiment as "positive" | "neutral" | "negative"
+                  }
+                />
               </div>
               <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
                 {entry.content}
