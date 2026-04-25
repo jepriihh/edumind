@@ -84,8 +84,8 @@ export default function MoodTrackingPage() {
         <SimpleLineChart
           data={
             viewMode === "weekly"
-              ? weeklyMoodData.map((d) => ({ day: d.week, value: d.value })) // Map 'week' menjadi 'day'
-              : monthlyMoodData
+              ? weeklyMoodData
+              : monthlyMoodData.map((d) => ({ day: d.week, value: d.value }))
           }
           height={220}
         />
